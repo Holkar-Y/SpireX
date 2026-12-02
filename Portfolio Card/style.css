@@ -42,7 +42,6 @@ body{
     text-align: center;
 }
 
-
 .image{
     width: 105px;
     height: 105px;
@@ -193,7 +192,6 @@ section {
     body {
         padding: 20px 12px;
     }
-
     #container {
         padding: 22px;
         width: 95%;
@@ -207,16 +205,13 @@ section {
         width: 100%;
         border-radius: 18px;
     }
-
     .name {
         font-size: 22px;
     }
-
     .project {
         flex-direction: column;
         align-items: flex-start;
     }
-
     .pro-h {
         width: 100%;
     }

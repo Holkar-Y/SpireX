@@ -22,7 +22,6 @@ function typeAnimation() {
     }
 
     let speed = isDeleting ? 60 : 120;
-
     if (!isDeleting && charIndex === currentRole.length) {
         speed = 1500;
         isDeleting = true;
@@ -35,5 +34,4 @@ function typeAnimation() {
 
     setTimeout(typeAnimation, speed);
 }
-
 typeAnimation();
