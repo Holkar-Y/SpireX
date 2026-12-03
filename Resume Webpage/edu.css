@@ -1,0 +1,153 @@
+.education-page {
+    min-height: 100vh;
+    padding: 50px 8%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+
+.education-header h2 {
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 25px;
+    letter-spacing: 2px;
+}
+.education-header h1 {
+    font-size: 38px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+.education-header p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+.education-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+}
+
+
+.education-card {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+.education-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.edu-icon {
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-content);
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+}
+
+.edu-icon span {
+    color: var(--accent);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.edu-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.edu-year {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 500;
+}
+.edu-details h2 {
+    font-size: 21px;
+    font-weight: 600;
+}
+.edu-details h3 {
+    color: var(--text-secondary);
+    font-size: 15px;
+    font-weight: 400;
+}
+.edu-description {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.edu-result {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    padding: 10px 16px;
+    width: fit-content;
+    background-color: var(--bg-content);
+    border-radius: 8px;
+}
+.edu-result span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+.edu-result strong {
+    color: var(--accent);
+    font-size: 17px;
+}
+
+@media (max-width: 768px) {
+    .education-page {
+        padding: 35px 25px;
+        gap: 35px;
+    }
+    .education-header h1 {
+        font-size: 32px;
+    }
+    .education-card {
+        padding: 22px;
+        gap: 18px;
+    }
+    .edu-details h2 {
+        font-size: 18px;
+    }
+}
+@media (max-width: 480px) {
+    .education-page {
+        padding: 25px 16px;
+    }
+    .education-card {
+        padding: 18px;
+        gap: 12px;
+    }
+    .edu-icon {
+        min-width: 40px;
+        height: 40px;
+    }
+    .edu-icon span {
+        font-size: 14px;
+    }
+    .edu-details h2 {
+        font-size: 16px;
+    }
+    .edu-details h3 {
+        font-size: 13px;
+    }
+    .edu-description {
+        font-size: 12px;
+    }
+}
