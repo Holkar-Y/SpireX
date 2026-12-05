@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="pricing-section">
+        <div class="section-heading">
+            <span class="subtitle">OUR PRICING</span>
+            <h1>Simple Plans. <span>Powerful Possibilities.</span></h1>
+            <p>
+                Choose the perfect plan for your needs.
+                Flexible pricing, powerful features, and no hidden costs.
+            </p>
+        </div>
+
+        <div class="billing-toggle">
+            <span class="billing-option active" id="monthly-label">Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="billing-switch">
+                <span class="slider"></span>
+            </label>
+
+            <span class="billing-option" id="yearly-label">Yearly</span>
+            <span class="save-badge">Save 20%</span>
+        </div>
+
+        <div class="pricing-container">
+            <div class="pricing-card">
+                <div class="plan-info">
+                    <h2>Basic</h2>
+                    <p>Perfect for getting started.</p>
+                </div>
+
+                <div class="price">
+                    <h3 class="price-amount" data-monthly="199" data-yearly="1910">₹199<span>/month</span>
+                    </h3>
+                </div>
+
+                <button class="plan-btn">Get Started</button>
+
+                <div class="features">
+                    <h4>What's included:</h4>
+                    <ul>
+                        <li>5 Projects</li>
+                        <li>Basic Support</li>
+                        <li>Basic Analytics</li>
+                        <li>5 GB Storage</li>
+                        <li>Community Access</li>
+                    </ul>
+                </div>
+            </div>
+
+    
+            <div class="pricing-card popular">
+                <span class="popular-tag">MOST POPULAR</span>
+                <div class="plan-info">
+                    <h2>Professional</h2>
+                    <p>For growing teams and creators.</p>
+                </div>
+
+                <div class="price">
+                    <h3 class="price-amount" data-monthly="499" data-yearly="4790">₹499<span>/month</span>
+                    </h3>
+                </div>
+
+                <button class="plan-btn">Get Started</button>
+
+                <div class="features">
+                    <h4>What's included:</h4>
+                    <ul>
+                        <li>20 Projects</li>
+                        <li>Priority Support</li>
+                        <li>Advanced Analytics</li>
+                        <li>50 GB Storage</li>
+                        <li>Team Collaboration</li>
+                    </ul>
+                </div>
+            </div>
+
+    
+            <div class="pricing-card">
+                <div class="plan-info">
+                    <h2>Premium</h2>
+                    <p>For maximum flexibility.</p>
+                </div>
+
+                <div class="price">
+                    <h3 class="price-amount" data-monthly="999" data-yearly="9590">₹999<span>/month</span>
+                    </h3>
+                </div>
+
+                <button class="plan-btn">Get Started</button>
+
+                <div class="features">
+                    <h4>What's included:</h4>
+                    <ul>
+                        <li>Unlimited Projects</li>
+                        <li>24/7 Premium Support</li>
+                        <li>Detailed Analytics</li>
+                        <li>Unlimited Storage</li>
+                        <li>Advanced Integrations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer-text">
+            Need a custom plan? <a href="#">Contact our team</a>
+        </p>
+
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
