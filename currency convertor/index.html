@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Currency Converter</h1>
+            <p>Convert currencies with live exchange rates.</p>
+        </header>
+
+        <main class="converter-card">
+
+            <div class="input-group">
+                <label for="amount">Enter Amount</label>
+                <input type="number" id="amount" placeholder="Enter amount" min="0" step="any" value="1">
+            </div>
+
+            <div class="currency-section">
+
+                <div class="currency-box">
+                    <label for="fromCurrency">From</label>
+                    <select id="fromCurrency">
+                        <option value="INR" selected>🇮🇳 INR - Indian Rupee</option>
+                        <option value="USD">🇺🇸 USD - US Dollar</option>
+                        <option value="EUR">🇪🇺 EUR - Euro</option>
+                        <option value="GBP">🇬🇧 GBP - British Pound</option>
+                        <option value="JPY">🇯🇵 JPY - Japanese Yen</option>
+                        <option value="AUD">🇦🇺 AUD - Australian Dollar</option>
+                        <option value="CAD">🇨🇦 CAD - Canadian Dollar</option>
+                        <option value="AED">🇦🇪 AED - UAE Dirham</option>
+                        <option value="SGD">🇸🇬 SGD - Singapore Dollar</option>
+                    </select>
+                </div>
+
+                <button type="button" id="swapBtn" class="swap-btn" aria-label="Swap currencies">
+                    ⇄
+                </button>
+
+                <div class="currency-box">
+                    <label for="toCurrency">To</label>
+                    <select id="toCurrency">
+                        <option value="USD" selected>🇺🇸 USD - US Dollar</option>
+                        <option value="INR">🇮🇳 INR - Indian Rupee</option>
+                        <option value="EUR">🇪🇺 EUR - Euro</option>
+                        <option value="GBP">🇬🇧 GBP - British Pound</option>
+                        <option value="JPY">🇯🇵 JPY - Japanese Yen</option>
+                        <option value="AUD">🇦🇺 AUD - Australian Dollar</option>
+                        <option value="CAD">🇨🇦 CAD - Canadian Dollar</option>
+                        <option value="AED">🇦🇪 AED - UAE Dirham</option>
+                        <option value="SGD">🇸🇬 SGD - Singapore Dollar</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="button" id="convertBtn" class="convert-btn">
+                Convert Currency
+            </button>
+
+            <div class="result-box" id="resultBox" aria-live="polite">
+                <p class="result-label">Converted Amount</p>
+                <h2 id="result">--</h2>
+                <p id="exchangeRate">Enter an amount and convert.</p>
+            </div>
+
+            <p id="errorMessage" class="error-message" role="alert"></p>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Currency Converter | Powered by Live Exchange Rates</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
