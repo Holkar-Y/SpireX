@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Expense Tracker</h1>
+        <p class="subtitle">Manage your daily expenses easily.</p>
+
+        <div class="total-box">
+            <h3>Total Expenses</h3>
+            <h2 id="totalAmount">₹0</h2>
+        </div>
+
+        <div class="form-box">
+            <h2>Add New Expense</h2>
+
+            <form id="expenseForm">
+                <input type="text" id="title"
+                    placeholder="Expense name" required>
+
+                <input type="number" id="amount"
+                    placeholder="Amount" min="0.01" step="0.01" required>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit">Add Expense</button>
+            </form>
+        </div>
+
+        <div class="expenses-box">
+            <h2>Expense History</h2>
+
+            <ul id="expenseList"></ul>
+
+            <p id="emptyMessage">No expenses added yet.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
