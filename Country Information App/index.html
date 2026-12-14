@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Information App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Country Explorer</h1>
+        <p class="subtitle">Discover information about any country</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="countryInput"
+                placeholder="Enter country name..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="countryCard" class="country-card hidden">
+            <img id="flag" src="" alt="Country Flag">
+
+            <h2 id="countryName"></h2>
+
+            <div class="details">
+                <p><strong>Capital:</strong> <span id="capital"></span></p>
+                <p><strong>Population:</strong> <span id="population"></span></p>
+                <p><strong>Region:</strong> <span id="region"></span></p>
+                <p><strong>Subregion:</strong> <span id="subregion"></span></p>
+                <p><strong>Currency:</strong> <span id="currency"></span></p>
+                <p><strong>Languages:</strong> <span id="languages"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
