@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>CarePlus <span>Hospital</span></h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Your Health, Our Priority</h1>
+        <p>Quality healthcare and expert doctors for a healthier life.</p>
+        <a href="#appointment" class="btn">Book Appointment</a>
+    </section>
+
+    <section id="doctors">
+        <h2>Our Doctors</h2>
+
+        <div class="doctor-container">
+            <div class="doctor-card">
+                <h3>Dr. Rahul Sharma</h3>
+                <p>Cardiologist</p>
+                <p>Experience: 10 Years</p>
+            </div>
+
+            <div class="doctor-card">
+                <h3>Dr. Priya Verma</h3>
+                <p>Dentist</p>
+                <p>Experience: 8 Years</p>
+            </div>
+
+            <div class="doctor-card">
+                <h3>Dr. Amit Patel</h3>
+                <p>Neurologist</p>
+                <p>Experience: 12 Years</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+            <div class="service-card">❤️ Cardiology</div>
+            <div class="service-card">🦷 Dental Care</div>
+            <div class="service-card">🧠 Neurology</div>
+            <div class="service-card">🦴 Orthopedics</div>
+        </div>
+    </section>
+
+    <section id="appointment">
+        <h2>Book an Appointment</h2>
+
+        <form id="appointmentForm">
+            <input type="text" id="name" placeholder="Patient Name" required>
+
+            <input type="tel" id="phone" placeholder="Phone Number"
+                pattern="[0-9]{10}" maxlength="10" required>
+
+            <select id="doctor" required>
+                <option value="">Select Doctor</option>
+                <option value="Dr. Rahul Sharma">Dr. Rahul Sharma - Cardiologist</option>
+                <option value="Dr. Priya Verma">Dr. Priya Verma - Dentist</option>
+                <option value="Dr. Amit Patel">Dr. Amit Patel - Neurologist</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <select id="time" required>
+                <option value="">Select Time</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>02:00 PM</option>
+                <option>04:00 PM</option>
+            </select>
+
+            <button type="submit">Confirm Appointment</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 CarePlus Hospital. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
