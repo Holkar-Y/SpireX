@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8fc;
+    color: #25243a;
+    line-height: 1.6;
+}
+
+.navbar {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+}
+.navbar h2 {
+    color: #4438ca;
+}
+.navbar h2 span {
+    color: #222;
+}
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 22px;
+    font-weight: 600;
+}
+.navbar a:hover {
+    color: #4438ca;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: #eeedff;
+}
+.hero h1 {
+    font-size: 38px;
+    color: #30258f;
+    margin-bottom: 12px;
+}
+.hero p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #4438ca;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 15px;
+}
+.btn:hover {
+    background: #30258f;
+}
+
+.container {
+    padding: 55px 7%;
+}
+.container h2 {
+    font-size: 27px;
+}
+.subtitle {
+    color: #777;
+    margin: 8px 0 25px;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.filters input,
+.filters select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+}
+.filters input {
+    flex: 1;
+}
+.filters select {
+    width: 200px;
+}
+
+.internship-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+.card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+.card h3 {
+    color: #30258f;
+    margin-bottom: 8px;
+}
+.card p {
+    color: #666;
+    font-size: 14px;
+    margin: 7px 0;
+}
+.category {
+    display: inline-block;
+    background: #eeedff;
+    color: #4438ca;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 8px 0;
+}
+.card-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.card-buttons button {
+    flex: 1;
+    padding: 9px;
+    font-size: 13px;
+}
+.details-btn {
+    background: white;
+    color: #4438ca;
+    border: 1px solid #4438ca;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.applications {
+    background: #eeedff;
+}
+.application-card {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 4px solid #4438ca;
+}
+.application-card p {
+    color: #666;
+    font-size: 14px;
+}
+.status {
+    color: #16845b;
+    font-weight: bold;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 100;
+}
+.modal-content {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+.modal-content label {
+    display: block;
+    margin: 12px 0 5px;
+}
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.modal-content textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+.modal-content .btn {
+    width: 100%;
+    margin-top: 18px;
+}
+
+.hidden {
+    display: none !important;
+}
+#noResults {
+    text-align: center;
+    color: #777;
+    padding: 25px;
+}
+
+footer {
+    text-align: center;
+    background: #25243a;
+    color: white;
+    padding: 22px;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .internship-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .navbar a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+    .hero h1 {
+        font-size: 28px;
+    }
+    .internship-list {
+        grid-template-columns: 1fr;
+    }
+    .filters {
+        flex-direction: column;
+    }
+    .filters select {
+        width: 100%;
+    }
+    .container {
+        padding: 40px 5%;
+    }
+}

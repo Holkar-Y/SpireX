@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternConnect - Internship Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>Intern<span>Connect</span></h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#internships">Internships</a>
+            <a href="#applications">My Applications</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Find Your Perfect Internship</h1>
+        <p>Explore opportunities, gain experience and build your career.</p>
+        <a href="#internships" class="btn">Explore Internships</a>
+    </section>
+
+
+    <section class="container" id="internships">
+
+        <h2>Available Internships</h2>
+        <p class="subtitle">Find opportunities that match your skills.</p>
+
+
+        <div class="filters">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search internships..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Development">Development</option>
+                <option value="Design">Design</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Data">Data</option>
+            </select>
+        </div>
+
+
+        <div class="internship-list" id="internshipList"></div>
+
+        <p id="noResults" class="hidden">
+            No internships found.
+        </p>
+
+    </section>
+
+
+    <section class="container applications" id="applications">
+
+        <h2>My Applications</h2>
+        <p class="subtitle">Track your internship applications here.</p>
+
+        <div id="applicationList">
+            <p>You haven't applied for any internships yet.</p>
+        </div>
+
+    </section>
+
+
+    <div class="modal hidden" id="detailsModal">
+        <div class="modal-content">
+            <button class="close" data-close="detailsModal">×</button>
+            <div id="detailsContent"></div>
+        </div>
+    </div>
+
+
+    <div class="modal hidden" id="applyModal">
+        <div class="modal-content">
+
+            <button class="close" data-close="applyModal">×</button>
+            <h2>Apply for Internship</h2>
+
+            <form id="applicationForm">
+                <input type="hidden" id="internshipId">
+
+                <label>Full Name</label>
+                <input type="text" id="studentName" required>
+
+                <label>Email Address</label>
+                <input type="email" id="studentEmail" required>
+
+                <label>Why do you want this internship?</label>
+                <textarea id="studentMessage" required></textarea>
+
+                <button type="submit" class="btn">
+                    Submit Application
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 InternConnect | Student Internship Portal</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
