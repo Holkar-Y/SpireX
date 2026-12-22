@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron & Olive | Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span>S.</span>
+            <div>
+                <h2>Saffron & Olive</h2>
+                <small>RESTAURANT & CAFE</small>
+            </div>
+        </div>
+
+        <nav>
+            <button class="nav-link active" data-page="menuPage">Menu</button>
+            <button class="nav-link" data-page="ordersPage">My Orders</button>
+        </nav>
+
+        <div class="open-status">
+            <span></span> Open Now
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <p class="tagline">FRESH FOOD · GOOD MOOD</p>
+                <h1>A little taste of happiness.</h1>
+                <p>Explore our menu and order your favourites.</p>
+            </div>
+            <div class="hero-icon">🍃</div>
+        </section>
+
+        <section id="menuPage" class="page active">
+
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">MADE WITH LOVE</p>
+                    <h2>Our Menu</h2>
+                </div>
+
+                <button class="primary-btn" id="addDishBtn">
+                    + Add Dish
+                </button>
+            </div>
+
+            <div class="toolbar">
+                <input type="text" id="searchInput"
+                    placeholder="Search dishes...">
+
+                <div class="categories">
+                    <button class="category active" data-category="All">All</button>
+                    <button class="category" data-category="Starters">Starters</button>
+                    <button class="category" data-category="Main Course">Main Course</button>
+                    <button class="category" data-category="Desserts">Desserts</button>
+                    <button class="category" data-category="Drinks">Drinks</button>
+                </div>
+            </div>
+
+            <div class="layout">
+                <div class="food-grid" id="foodGrid"></div>
+
+                <aside class="cart">
+                    <h2>Your Order 🛒</h2>
+                    <p class="cart-subtitle">Freshly picked for you</p>
+
+                    <label>Customer Name</label>
+                    <input type="text" id="customerName"
+                        placeholder="Enter your name">
+
+                    <div id="cartItems" class="cart-items">
+                        <p class="empty">Your cart is empty 🍽️</p>
+                    </div>
+
+                    <div class="bill">
+                        <div>
+                            <span>Subtotal</span>
+                            <strong id="subtotal">₹0.00</strong>
+                        </div>
+                        <div>
+                            <span>GST (5%)</span>
+                            <strong id="tax">₹0.00</strong>
+                        </div>
+                        <div class="total">
+                            <span>Total</span>
+                            <strong id="total">₹0.00</strong>
+                        </div>
+                    </div>
+
+                    <button class="checkout-btn" id="placeOrderBtn">
+                        Place Order →
+                    </button>
+                </aside>
+            </div>
+        </section>
+
+        <section id="ordersPage" class="page">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">YOUR FOOD JOURNEY</p>
+                    <h2>Previous Orders</h2>
+                </div>
+            </div>
+            <div id="ordersList" class="orders-list"></div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="dishModal">
+        <div class="modal">
+            <div class="modal-heading">
+                <h2 id="modalTitle">Add New Dish</h2>
+                <button id="closeModal">✕</button>
+            </div>
+
+            <form id="dishForm">
+
+                <label>Dish Name</label>
+                <input type="text" id="dishName"
+                    placeholder="Enter dish name" required>
+
+                <label>Image URL</label>
+                <input type="url" id="dishImage"
+                    placeholder="Paste image URL" required>
+
+                <label>Category</label>
+                <select id="dishCategory" required>
+                    <option value="Starters">Starters</option>
+                    <option value="Main Course">Main Course</option>
+                    <option value="Desserts">Desserts</option>
+                    <option value="Drinks">Drinks</option>
+                </select>
+
+                <label>Price (₹)</label>
+                <input type="number" id="dishPrice"
+                    placeholder="Enter price" min="1" required>
+
+                <button type="submit" class="primary-btn save-btn">Save Dish</button>
+
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Saffron & Olive. Made with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
