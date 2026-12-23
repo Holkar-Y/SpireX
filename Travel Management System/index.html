@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roamly | Explore The World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <a href="#" class="logo">roam<span>ly.</span></a>
+
+        <p class="menu-label">MENU</p>
+
+        <nav>
+            <a href="#home" class="nav-link active">⌂ <span>Discover</span></a>
+            <a href="#destinations" class="nav-link">◎ <span>Destinations</span></a>
+            <a href="#packages" class="nav-link">✈ <span>Packages</span></a>
+            <a href="#bookings" class="nav-link">▤ <span>My Bookings</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="side-note">
+                <span>✦</span>
+                <h3>Ready for your next adventure?</h3>
+                <p>Discover places that make memories.</p>
+                <a href="#packages">Explore now →</a>
+            </div>
+            <p class="copyright">© 2026 Roamly Travel</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+                <h2>Explore the extraordinary.</h2>
+            </div>
+            <div class="top-tag">✦ Travel beyond limits</div>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="hero-tag">✦ EXPLORE THE WORLD</span>
+                <h1>Find your next<br>great <em>escape.</em></h1>
+                <p>Discover beautiful destinations, unforgettable experiences and journeys worth remembering.</p>
+                <a href="#packages" class="primary-btn">Explore trips <span>↗</span></a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200" alt="Beautiful Italian coastal village">
+                <div class="image-caption">
+                    <span>FEATURED DESTINATION</span>
+                    <h3>Italian Riviera</h3>
+                    <p>Italy · Europe</p>
+                </div>
+                <div class="image-number">01 / 06</div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PLAN YOUR JOURNEY</p>
+                    <h2>Where do you want to go?</h2>
+                </div>
+                <span class="search-icon">⌕</span>
+            </div>
+
+            <form id="searchForm" class="search-form">
+                <div class="search-field">
+                    <label>DESTINATION</label>
+                    <input type="text" id="destinationInput" placeholder="Where are you going?">
+                </div>
+
+                <div class="search-field">
+                    <label>TRAVEL DATE</label>
+                    <input type="date" id="searchDate">
+                </div>
+
+                <div class="search-field">
+                    <label>TRAVELERS</label>
+                    <select id="searchTravelers">
+                        <option value="1">1 Traveler</option>
+                        <option value="2" selected>2 Travelers</option>
+                        <option value="3">3 Travelers</option>
+                        <option value="4">4 Travelers</option>
+                        <option value="5">5 Travelers</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="search-btn">Search trips ↗</button>
+            </form>
+        </section>
+
+
+        <section class="destinations-section" id="destinations">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PLACES TO FALL IN LOVE WITH</p>
+                    <h2>Popular destinations</h2>
+                </div>
+                <a href="#packages" class="text-link">View all trips ↗</a>
+            </div>
+
+            <div class="destination-grid">
+                <article class="destination-card destination-large">
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Santorini Greece">
+                    <div class="destination-info">
+                        <span>GREECE</span>
+                        <h3>Santorini</h3>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=700" alt="Bali">
+                    <div class="destination-info">
+                        <span>INDONESIA</span>
+                        <h3>Bali</h3>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Mountain landscape">
+                    <div class="destination-info">
+                        <span>INDIA</span>
+                        <h3>Manali</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="packages-section" id="packages">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">HANDPICKED FOR YOU</p>
+                    <h2>Explore our packages</h2>
+                </div>
+                <div class="package-filters">
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="Beach">Beach</button>
+                    <button class="filter-btn" data-filter="Adventure">Adventure</button>
+                    <button class="filter-btn" data-filter="City">City</button>
+                </div>
+            </div>
+
+            <div class="package-list" id="packageList"></div>
+            <p class="empty-message" id="emptyMessage" hidden>No trips found. Try another destination.</p>
+        </section>
+
+
+        <section class="bookings-section" id="bookings">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR TRAVEL JOURNEY</p>
+                    <h2>My reservations</h2>
+                </div>
+                <span class="booking-count" id="bookingCount">0 BOOKINGS</span>
+            </div>
+
+            <div class="booking-list" id="bookingList">
+                <div class="empty-bookings">
+                    <span>✈</span>
+                    <h3>No bookings yet</h3>
+                    <p>Your next adventure is waiting for you.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <a href="#" class="logo">roam<span>ly.</span></a>
+            <p>Collect moments, not things. ✦</p>
+        </footer>
+
+    </main>
+</div>
+
+<div class="modal" id="bookingModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeBooking">&times;</button>
+        <p class="eyebrow">MAKE IT OFFICIAL</p>
+        <h2>Book your adventure</h2>
+        <p class="modal-subtitle" id="selectedPackage"></p>
+
+        <form id="bookingForm">
+            <input type="hidden" id="packageId">
+
+            <label>Full name</label>
+            <input type="text" id="customerName" placeholder="Enter your name" required>
+
+            <label>Email address</label>
+            <input type="email" id="customerEmail" placeholder="Enter your email" required>
+
+            <label>Phone number</label>
+            <input type="tel" id="customerPhone" placeholder="Enter your phone number" pattern="[0-9]{10}" maxlength="10" required>
+
+            <div class="form-row">
+                <div>
+                    <label>Travel date</label>
+                    <input type="date" id="bookingDate" required>
+                </div>
+                <div>
+                    <label>Travelers</label>
+                    <input type="number" id="passengers" min="1" max="10" value="2" required>
+                </div>
+            </div>
+
+            <div class="price-preview">
+                <span>Total amount</span>
+                <strong id="totalPrice">₹0</strong>
+            </div>
+
+            <button type="submit" class="primary-btn full-btn">Confirm booking ↗</button>
+        </form>
+    </div>
+</div>
+
+<div class="modal" id="detailsModal">
+    <div class="modal-content details-content">
+        <button class="close-btn" id="closeDetails">&times;</button>
+        <p class="eyebrow">RESERVATION INFORMATION</p>
+        <h2>Booking details</h2>
+        <div id="bookingDetails"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
