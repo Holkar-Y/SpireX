@@ -1,0 +1,358 @@
+:root {
+    --bg: #11121a;
+    --panel: #1b1c27;
+    --key: #292a38;
+    --key-hover: #38394b;
+    --purple: #a78bfa;
+    --purple-dark: #7956d9;
+    --text: #f2f0fa;
+    --muted: #89899d;
+    --border: #303140;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    background:
+        radial-gradient(circle at 15% 5%, #28203e 0, transparent 35%),
+        var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 30px 5%;
+}
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: var(--purple);
+    color: #171321;
+    font-size: 25px;
+}
+.brand h1 {
+    font-size: 24px;
+    letter-spacing: -1px;
+}
+.brand h1 span {
+    color: var(--purple);
+}
+.brand p {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 3px;
+}
+.status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #b7b6c6;
+    font-size: 12px;
+    background: var(--panel);
+    padding: 11px 16px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+}
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #6ee7a0;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #6ee7a0;
+}
+
+.workspace {
+    background: rgba(27, 28, 39, 0.94);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+.section-title,
+.keyboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.eyebrow {
+    color: var(--purple);
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+.section-title h2,
+.keyboard-header h2 {
+    font-size: 21px;
+    font-weight: 600;
+}
+.clear-btn {
+    background: #292a38;
+    border: 1px solid var(--border);
+    color: #c5c2d4;
+    padding: 11px 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+.clear-btn:hover {
+    background: #442c43;
+    color: #ff9cae;
+}
+
+.typing-area {
+    margin-top: 25px;
+    background: #13141d;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+.typing-label {
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+#typingStatus {
+    color: #6ee7a0;
+    letter-spacing: 0;
+    font-weight: 500;
+}
+#textInput {
+    width: 100%;
+    height: 155px;
+    resize: vertical;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #f3f0ff;
+    padding: 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    caret-color: var(--purple);
+}
+#textInput::placeholder {
+    color: #626275;
+}
+.editor-footer {
+    border-top: 1px solid var(--border);
+    padding: 12px 18px;
+    display: flex;
+    gap: 25px;
+    color: var(--muted);
+    font-size: 10px;
+}
+.editor-footer strong {
+    color: var(--purple);
+    margin-right: 3px;
+}
+
+.keyboard-header {
+    margin: 35px 0 20px;
+}
+.keyboard-indicators {
+    display: flex;
+    gap: 8px;
+}
+.keyboard-indicators span {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+    color: var(--muted);
+    background: #13141d;
+    border: 1px solid var(--border);
+    padding: 9px 11px;
+    border-radius: 6px;
+}
+.keyboard-indicators span.active {
+    color: var(--purple);
+    border-color: var(--purple-dark);
+    background: #29213c;
+}
+
+.keyboard {
+    background: #151620;
+    border: 1px solid var(--border);
+    padding: 17px;
+    border-radius: 13px;
+}
+.key-row {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-bottom: 8px;
+}
+.key-row:last-child {
+    margin-bottom: 0;
+}
+.key {
+    flex: 1;
+    min-width: 0;
+    height: 51px;
+    border: 1px solid #3b3c4d;
+    border-bottom: 4px solid #3b3c4d;
+    border-radius: 7px;
+    background: var(--key);
+    color: #eeecf7;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.12s, transform 0.12s;
+}
+.key:hover {
+    background: var(--key-hover);
+}
+.key:active,
+.key.pressed {
+    transform: translateY(3px);
+    border-bottom-width: 1px;
+    background: var(--purple-dark);
+    color: white;
+}
+.key.special {
+    background: #343444;
+    color: #c9c4df;
+    font-size: 10px;
+    flex: 1.5;
+}
+.key.special:hover {
+    background: #454458;
+}
+.key.backspace {
+    flex: 2;
+}
+.key.caps {
+    flex: 1.8;
+}
+.key.enter {
+    flex: 1.8;
+}
+.key.shift {
+    flex: 2;
+}
+.key.space {
+    flex: 6;
+    background: #343044;
+    color: var(--purple);
+}
+.key.space:hover {
+    background: #45375f;
+}
+.key.active {
+    background: var(--purple-dark);
+    border-color: var(--purple-dark);
+    color: white;
+}
+.bottom-row .key {
+    height: 45px;
+}
+
+.keyboard-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 10px;
+}
+.keyboard-footer p:first-child {
+    color: var(--purple);
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    color: #666678;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 850px) {
+    body {
+        padding: 20px 3%;
+    }
+    .workspace {
+        padding: 20px;
+    }
+    .keyboard {
+        overflow-x: auto;
+    }
+    .key-row {
+        min-width: 680px;
+    }
+}
+
+@media (max-width: 550px) {
+    .header {
+        align-items: flex-start;
+    }
+    .status {
+        font-size: 9px;
+        padding: 9px;
+    }
+    .brand h1 {
+        font-size: 20px;
+    }
+    .brand-icon {
+        width: 40px;
+        height: 40px;
+    }
+    .workspace {
+        padding: 15px;
+    }
+    .section-title h2,
+    .keyboard-header h2 {
+        font-size: 17px;
+    }
+    .section-title {
+        align-items: flex-start;
+    }
+    .clear-btn {
+        padding: 9px;
+        font-size: 9px;
+    }
+    .keyboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .keyboard-indicators {
+        width: 100%;
+    }
+    .keyboard-footer,
+    footer {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .editor-footer {
+        gap: 12px;
+        font-size: 9px;
+    }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeySpace | Virtual Keyboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">⌨</div>
+                <div>
+                    <h1>KeySpace<span>.</span></h1>
+                    <p>VIRTUAL KEYBOARD</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Keyboard Ready
+            </div>
+        </header>
+
+        <section class="workspace">
+            <div class="section-title">
+                <div>
+                    <p class="eyebrow">YOUR WORKSPACE</p>
+                    <h2>Start typing something.</h2>
+                </div>
+                <button id="clearBtn" class="clear-btn">✕ Clear text</button>
+            </div>
+
+            <div class="typing-area">
+                <div class="typing-label">
+                    <span>TEXT EDITOR</span>
+                    <span id="typingStatus">Ready to type</span>
+                </div>
+
+                <textarea
+                    id="textInput"
+                    placeholder="Click the keys below or use your physical keyboard..."
+                    spellcheck="false"
+                ></textarea>
+
+                <div class="editor-footer">
+                    <span><strong id="charCount">0</strong> Characters</span>
+                    <span><strong id="wordCount">0</strong> Words</span>
+                    <span><strong id="lineCount">1</strong> Lines</span>
+                </div>
+            </div>
+
+            <div class="keyboard-header">
+                <div>
+                    <p class="eyebrow">INTERACTIVE KEYBOARD</p>
+                    <h2>Type with your fingertips.</h2>
+                </div>
+
+                <div class="keyboard-indicators">
+                    <span id="capsIndicator">CAPS LOCK: OFF</span>
+                    <span id="shiftIndicator">SHIFT: OFF</span>
+                </div>
+            </div>
+
+            <div class="keyboard" id="keyboard">
+                <div class="key-row">
+                    <button class="key" data-key="`">`</button>
+                    <button class="key" data-key="1">1</button>
+                    <button class="key" data-key="2">2</button>
+                    <button class="key" data-key="3">3</button>
+                    <button class="key" data-key="4">4</button>
+                    <button class="key" data-key="5">5</button>
+                    <button class="key" data-key="6">6</button>
+                    <button class="key" data-key="7">7</button>
+                    <button class="key" data-key="8">8</button>
+                    <button class="key" data-key="9">9</button>
+                    <button class="key" data-key="0">0</button>
+                    <button class="key" data-key="-">-</button>
+                    <button class="key" data-key="=">=</button>
+                    <button class="key special backspace" data-action="backspace">Backspace</button>
+                </div>
+
+                <div class="key-row">
+                    <button class="key special" data-action="tab">Tab</button>
+                    <button class="key" data-key="q">Q</button>
+                    <button class="key" data-key="w">W</button>
+                    <button class="key" data-key="e">E</button>
+                    <button class="key" data-key="r">R</button>
+                    <button class="key" data-key="t">T</button>
+                    <button class="key" data-key="y">Y</button>
+                    <button class="key" data-key="u">U</button>
+                    <button class="key" data-key="i">I</button>
+                    <button class="key" data-key="o">O</button>
+                    <button class="key" data-key="p">P</button>
+                    <button class="key" data-key="[">[</button>
+                    <button class="key" data-key="]">]</button>
+                    <button class="key" data-key="\\">\</button>
+                </div>
+
+                <div class="key-row">
+                    <button class="key special caps" data-action="caps">Caps Lock</button>
+                    <button class="key" data-key="a">A</button>
+                    <button class="key" data-key="s">S</button>
+                    <button class="key" data-key="d">D</button>
+                    <button class="key" data-key="f">F</button>
+                    <button class="key" data-key="g">G</button>
+                    <button class="key" data-key="h">H</button>
+                    <button class="key" data-key="j">J</button>
+                    <button class="key" data-key="k">K</button>
+                    <button class="key" data-key="l">L</button>
+                    <button class="key" data-key=";">;</button>
+                    <button class="key" data-key="'">'</button>
+                    <button class="key special enter" data-action="enter">Enter</button>
+                </div>
+
+                <div class="key-row">
+                    <button class="key special shift" data-action="shift">⇧ Shift</button>
+                    <button class="key" data-key="z">Z</button>
+                    <button class="key" data-key="x">X</button>
+                    <button class="key" data-key="c">C</button>
+                    <button class="key" data-key="v">V</button>
+                    <button class="key" data-key="b">B</button>
+                    <button class="key" data-key="n">N</button>
+                    <button class="key" data-key="m">M</button>
+                    <button class="key" data-key=",">,</button>
+                    <button class="key" data-key=".">.</button>
+                    <button class="key" data-key="/">/</button>
+                    <button class="key special shift" data-action="shift">⇧ Shift</button>
+                </div>
+
+                <div class="key-row bottom-row">
+                    <button class="key special" data-action="ctrl">Ctrl</button>
+                    <button class="key special" data-action="alt">Alt</button>
+                    <button class="key space" data-action="space">Space</button>
+                    <button class="key special" data-action="alt">Alt</button>
+                    <button class="key special" data-action="ctrl">Ctrl</button>
+                    <button class="key special" data-action="backspace">⌫</button>
+                </div>
+
+            </div>
+
+            <div class="keyboard-footer">
+                <p>✦ Click any key to start typing</p>
+                <p>Designed for a better typing experience.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>KEYSPACE © 2026</p>
+            <p>TYPE. CREATE. EXPRESS.</p>
+        </footer>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
