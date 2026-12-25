@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chromatic | Colour Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page-wrapper">
+
+        <header class="navbar">
+            <a href="#" class="logo">
+                <span class="logo-icon">◈</span>
+                chromatic<span>.</span>
+            </a>
+
+            <div class="nav-tag">
+                <span class="status-dot"></span>
+                COLOUR STUDIO
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="eyebrow">
+                    <span></span> YOUR DAILY DOSE OF COLOUR
+                </div>
+
+                <h1>Find your next<br><span>perfect palette.</span></h1>
+
+                <p>
+                    Discover beautiful colour combinations.
+                    Lock your favourites and keep exploring.
+                </p>
+            </section>
+
+            <section class="palette-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">YOUR CANVAS</span>
+                        <h2>Explore colours</h2>
+                    </div>
+
+                    <span class="palette-count">05 COLOURS</span>
+                </div>
+
+                <div class="palette-grid" id="paletteGrid">
+
+                    <!-- Colour cards generated using JavaScript -->
+
+                </div>
+
+                <div class="palette-actions">
+                    <button class="generate-btn" id="generateBtn">
+                        <span class="refresh-icon">↻</span>
+                        Generate palette
+                    </button>
+
+                    <button class="copy-all-btn" id="copyAllBtn">
+                        <span>▣</span>
+                        Copy all colours
+                    </button>
+                </div>
+
+                <p class="keyboard-hint">
+                    <span>TIP</span> Press the spacebar to generate a new palette
+                </p>
+
+            </section>
+
+            <section class="info-section">
+                <div class="info-card">
+                    <span class="info-icon">✦</span>
+                    <div>
+                        <h3>Explore freely</h3>
+                        <p>Generate endless colour combinations.</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">♧</span>
+                    <div>
+                        <h3>Save your favourites</h3>
+                        <p>Lock the colours you love.</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">▣</span>
+                    <div>
+                        <h3>Ready to use</h3>
+                        <p>Copy HEX and RGB codes instantly.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <span>CHROMATIC © 2026</span>
+            <span>MADE FOR THE LOVE OF COLOUR.</span>
+        </footer>
+
+    </div>
+
+    <div class="toast" id="toast">Colour copied!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
